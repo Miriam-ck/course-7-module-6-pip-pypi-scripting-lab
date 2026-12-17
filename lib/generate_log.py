@@ -1,7 +1,5 @@
 from datetime import datetime
 
-import requests
-
 
 def generate_log(data):
     """Write each item in data to a dated log file and return the filename."""
@@ -24,6 +22,8 @@ def generate_log(data):
 
 def fetch_data():
     """Fetch a sample post from a public API."""
+    import requests
+
     response = requests.get(
         "https://jsonplaceholder.typicode.com/posts/1", timeout=10
     )
